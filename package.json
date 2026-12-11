@@ -39,7 +39,7 @@
     "@commitlint/config-conventional": "^21.3.0",
     "@next/bundle-analyzer": "^16.5.1",
     "@playwright/test": "^1.66.0",
-    "@tailwindcss/turbopack": "4.3.3",
+    "@tailwindcss/turbopack": "4.3.5",
     "@tanstack/react-query-devtools": "^5.108.7",
     "@types/node": "^20",
     "@types/react": "^19",
